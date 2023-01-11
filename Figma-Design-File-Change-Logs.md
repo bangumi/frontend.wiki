@@ -1,5 +1,9 @@
 [点击前往 Figma 项目地址](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=0%3A1&t=VXAY7ds29ui5gYLb-1)
 
+### 2023-01-11 15:43 - 维基编辑页面
+
+- 将「详细描述」子页面中「入门模式」的交互做了微调，增加了二级项目名的样式
+
 ### 2023-01-09 13:44 - 全站色彩标准更新
 
 - 将主要用于文字的三个颜色标准（`Text/Gray 100`、`Text/Gray 80`、`Text/Gray 60`）、与之搭配较多（比如分隔线）的装饰色（`BG/Gray 10`）做了调整，统一提高了灰度水平
