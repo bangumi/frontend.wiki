@@ -9,7 +9,7 @@
 - 全站已有设计稿的默认宽度更新，主内容区域的宽度须统一变更为 1200px：
     - [x] 主页 `Home`
     - [x] 搜索结果 `Search`
-    - [ ] 通知 `Notification`
+    - [x] 通知 `Notification`
     - [ ] 条目 `Subject Brief` 等
     - [ ] 角色 `Character Brief` 等
     - [ ] 小组 `Group Home` 等
@@ -20,6 +20,7 @@
 ### 2023-02-07 16:38 - 通知页面
 
 - 调整带控件的文本编辑器设计（对应名为 `contentInput`、`commentInput`、`message` 的组件），统一在文本框内、控件行的最右端增加字数统计，统一删除原位于提交按钮右侧的字数统计
+- 应宽度调整，删去原来位于每条私信标题后的「last reply @ 」字样
 
 ### 2023-02-07 00:36 - 页脚
 
