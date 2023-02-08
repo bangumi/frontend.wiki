@@ -11,7 +11,7 @@
     - [x] 搜索结果 `Search`
     - [x] 通知 `Notification`
     - [ ] 条目 `Subject Brief` 等
-    - [ ] 角色 `Character Brief` 等
+    - [ ] 角色 `Character Brief` 等 🚧
     - [ ] 小组 `Group Home` 等
     - [ ] 维基编辑器 `Wiki Editor`
 
