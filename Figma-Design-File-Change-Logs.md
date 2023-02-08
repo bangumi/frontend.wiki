@@ -17,6 +17,10 @@
 
 ## 更新记录
 
+### 2023-02-08 16:47 - 角色页面
+
+- 调整[角色概览](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=414%3A2125&t=fXNloIVRRnYXc0T6-0)页面的宽度，同步调整页面中两栏的宽度、间距；修改了角色（条目）封面图下方[信息列表](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1160%3A3114&t=fXNloIVRRnYXc0T6-0)的呈现方式，键名和键值从原来的横向排列变为纵向排列
+
 ### 2023-02-08 15:44 - 搜索结果、通知页面
 
 - 调整[搜索结果](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=45%3A130&t=fXNloIVRRnYXc0T6-0)页面中两栏之间的间距（从 20px 改为 30px），右边栏宽度不变、左栏缩窄，同步调整上方搜索栏三组件之间的间距（从 20px 改为 30px）
