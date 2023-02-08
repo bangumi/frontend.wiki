@@ -17,6 +17,11 @@
 
 ## 更新记录
 
+### 2023-02-08 15:44 - 搜索结果、通知页面
+
+- 调整[搜索结果](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=45%3A130&t=fXNloIVRRnYXc0T6-0)页面中两栏之间的间距（从 20px 改为 30px），右边栏宽度不变、左栏缩窄，同步调整上方搜索栏三组件之间的间距（从 20px 改为 30px）
+- 调整[通知](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=2666%3A9575&t=fXNloIVRRnYXc0T6-0)页面中两栏之间的间距（从 20px 改为 30px），左右两栏等幅缩窄
+
 ### 2023-02-07 16:38 - 通知页面
 
 - 调整带控件的文本编辑器设计（对应名为 `contentInput`、`commentInput`、`message` 的组件），统一在文本框内、控件行的最右端增加字数统计，统一删除原位于提交按钮右侧的字数统计
