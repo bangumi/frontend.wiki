@@ -12,10 +12,14 @@
     - [x] 通知 [`Notification`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=2666%3A9575&t=fXNloIVRRnYXc0T6-0)
     - [ ] 条目 [`Subject Brief`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=4294%3A12598&t=fXNloIVRRnYXc0T6-0) 等
     - [x] 角色 [`Character Brief`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=414%3A2125&t=fXNloIVRRnYXc0T6-0) 等
-    - [ ] 小组 [`Group Home`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1272%3A3740&t=fXNloIVRRnYXc0T6-0) 等
+    - [ ] 小组 [`Group Home`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1272%3A3740&t=fXNloIVRRnYXc0T6-0) 等 🚧
     - [ ] 维基编辑器 [`Wiki Editor`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=3101%3A10839&t=fXNloIVRRnYXc0T6-0)
 
 ## 更新记录
+
+### 2023-02-10 01:19 - 小组页面
+
+- 调整小组页面的[小组概览](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1272%3A3740&t=4sPy2SAhdcxps9pU-0)子页面宽度，同时调整了页面内部的部分设计，主要是修改了右边栏第一个模块（发新主题等）的设计，因为缩窄了嘛
 
 ### 2023-02-09 15:22 - 角色页面
 
