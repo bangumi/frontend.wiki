@@ -19,7 +19,7 @@
 
 ### 2023-02-10 01:19 - 小组页面
 
-- 调整小组页面的[小组概览](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1272%3A3740&t=4sPy2SAhdcxps9pU-0)、[组内讨论](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1559%3A4790&t=4sPy2SAhdcxps9pU-0)两个子页面的宽度，同时调整了页面内部的部分设计，主要是修改了右边栏第一个模块（发新主题等）的设计，因为缩窄了嘛
+- 调整小组页面的[小组概览](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1272%3A3740&t=4sPy2SAhdcxps9pU-0)、[组内讨论](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1559%3A4790&t=4sPy2SAhdcxps9pU-0)、[小组成员](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1562%3A11717&t=4sPy2SAhdcxps9pU-0)三个子页面的宽度，同时调整了页面内部的部分设计，主要是修改了右边栏的设计，因为缩窄了嘛
 
 ### 2023-02-09 15:22 - 角色页面
 
