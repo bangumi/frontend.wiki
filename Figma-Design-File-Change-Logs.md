@@ -10,7 +10,6 @@
     - [x] 主页 [`Home`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=2%3A2&t=fXNloIVRRnYXc0T6-0)
     - [x] 搜索结果 [`Search`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=45%3A130&t=fXNloIVRRnYXc0T6-0)
     - [x] 通知 [`Notification`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=2666%3A9575&t=fXNloIVRRnYXc0T6-0)
-    - [ ] 条目 [`Subject Brief`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=4294%3A12598&t=fXNloIVRRnYXc0T6-0) 等
     - [x] 角色 [`Character Brief`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=414%3A2125&t=fXNloIVRRnYXc0T6-0) 等
     - [x] 小组 [`Group Home`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1272%3A3740&t=fXNloIVRRnYXc0T6-0) 等
     - [ ] 维基编辑器 [`Wiki Editor`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=3101%3A10839&t=fXNloIVRRnYXc0T6-0) 🚧
