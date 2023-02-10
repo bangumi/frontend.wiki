@@ -12,10 +12,14 @@
     - [x] 通知 [`Notification`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=2666%3A9575&t=fXNloIVRRnYXc0T6-0)
     - [ ] 条目 [`Subject Brief`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=4294%3A12598&t=fXNloIVRRnYXc0T6-0) 等
     - [x] 角色 [`Character Brief`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=414%3A2125&t=fXNloIVRRnYXc0T6-0) 等
-    - [ ] 小组 [`Group Home`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1272%3A3740&t=fXNloIVRRnYXc0T6-0) 等 🚧
-    - [ ] 维基编辑器 [`Wiki Editor`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=3101%3A10839&t=fXNloIVRRnYXc0T6-0)
+    - [x] 小组 [`Group Home`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1272%3A3740&t=fXNloIVRRnYXc0T6-0) 等
+    - [ ] 维基编辑器 [`Wiki Editor`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=3101%3A10839&t=fXNloIVRRnYXc0T6-0) 🚧
 
 ## 更新记录
+
+### 2023-02-10 14:41 - 小组页面
+
+- 调整小组页面的[小组发帖](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=2165%3A9278&t=Uw3hZi2CM5GYxcbw-0)子页面的宽度及相关设计，暂时隐去了原来边栏上的「文档信息」组件（因为原本就有点聊胜于无的字数统计、语法帮助都在其他地方有了）；修改了边栏中当前小组信息的设计，把三个子页面的按钮调到文字简介上方，并缩减文案使按钮更紧凑
 
 ### 2023-02-10 01:19 - 小组页面
 
