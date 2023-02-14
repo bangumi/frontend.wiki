@@ -16,6 +16,10 @@
 
 ## 更新记录
 
+### 2023-02-14 17:45 - 弹出菜单样式修改
+
+- 为浮于上层的弹出菜单新增了投影效果，截至目前涉及了[顶级导航栏下来菜单](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1376%3A5181&t=oWB89kUcwUY4YAKc-0)、[搜索结果页面中每个结果下方收藏按钮 hover 效果](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1376%3A5182&t=oWB89kUcwUY4YAKc-0)两处有变化
+
 ### 2023-02-14 11:58 - 小组页面
 
 - 忘记给小组里面的帖文页面设置楼主的编辑、删除功能了，已在[小组帖文](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1569%3A6795&t=fxj03E5VeVJKJ0dl-0)页面顶上补上了，在楼主正文、按时间浏览控件之间左对齐，与各楼的控件设计保持一致，这里加了一个「评论」按钮，点击它可以快速跳转到最底下的文本编辑器，方便楼层很高时使用
