@@ -16,6 +16,11 @@
 
 ## 更新记录
 
+### 2023-02-19 16:43 - 小组页面、发布按钮微调
+
+- 小组帖子页面中，将右边栏的「小组信息」标题行去掉
+- 原来提交回复的按钮偏小，全局统一调整为 38px 高
+
 ### 2023-02-14 17:45 - 弹出菜单样式修改
 
 - 为浮于上层的弹出菜单新增了投影效果，截至目前涉及了[顶级导航栏下来菜单](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1376%3A5181&t=oWB89kUcwUY4YAKc-0)、[搜索结果页面中每个结果下方收藏按钮 hover 效果](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1376%3A5182&t=oWB89kUcwUY4YAKc-0)两处有变化
