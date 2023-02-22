@@ -19,6 +19,7 @@
 ### 2023-02-22 13:55 - 维基编辑器页面
 
 - 优化关联角色、人物、条目等子页面中涉及的[已关联内容列表](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1376%3A5183&t=TMi2pVkcpa230Whe-0)的交互表现，默认直接展示拖动把手、删除按钮而不再是鼠标移过时才展示，并引入了已有的数字排序功能设计，方便编辑者直接编辑每一行的序号，从而直接得到排序结果；顺手将拖动、删除按钮组件化，方便日后统一管理
+- 完成了对[详细描述](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=3109%3A10750&t=TMi2pVkcpa230Whe-0)页面入门编辑模式的交互修改，更紧凑且易用；由于 Figma 的原型展示效果有限，在[涉及的 Figma 组件](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1376%3A5183&t=TMi2pVkcpa230Whe-0)上批注了一些动效设计提示
 
 ### 2023-02-19 16:43 - 小组页面、发布按钮微调
 
