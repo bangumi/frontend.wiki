@@ -16,6 +16,10 @@
 
 ## 更新记录
 
+### 2023-02-23 01:00 - 维基编辑器页面
+
+- 调整了[条目封面](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=3109%3A10750&t=fnWYUE3dmD9Skz0a-0)、[关联角色](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=3109%3A10750&t=fnWYUE3dmD9Skz0a-0)、[关联人物](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=3109%3A10750&t=fnWYUE3dmD9Skz0a-0)、[关联条目](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=3109%3A10750&t=fnWYUE3dmD9Skz0a-0)等值页面的宽度，同时调整页面内部的间距、元素宽度等
+
 ### 2023-02-22 13:55 - 维基编辑器页面
 
 - 优化关联角色、人物、条目等子页面中涉及的[已关联内容列表](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1376%3A5183&t=TMi2pVkcpa230Whe-0)的交互表现，默认直接展示拖动把手、删除按钮而不再是鼠标移过时才展示，并引入了已有的数字排序功能设计，方便编辑者直接编辑每一行的序号，从而直接得到排序结果；顺手将拖动、删除按钮组件化，方便日后统一管理
