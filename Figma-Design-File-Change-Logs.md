@@ -21,6 +21,7 @@
 - 优化关联角色、人物、条目等子页面中涉及的[已关联内容列表](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1376%3A5183&t=TMi2pVkcpa230Whe-0)的交互表现，默认直接展示拖动把手、删除按钮而不再是鼠标移过时才展示，并引入了已有的数字排序功能设计，方便编辑者直接编辑每一行的序号，从而直接得到排序结果；顺手将拖动、删除按钮组件化，方便日后统一管理
 - 完成了对[详细描述](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=3109%3A10750&t=TMi2pVkcpa230Whe-0)页面入门编辑模式的交互修改，更紧凑且易用；由于 Figma 的原型展示效果有限，在[涉及的 Figma 组件](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1376%3A5183&t=TMi2pVkcpa230Whe-0)上批注了一些动效设计提示
 - 调整了[详细描述的入门模式](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=3109%3A10750&t=TMi2pVkcpa230Whe-0)和[维基模式](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=3109%3A10750&t=TMi2pVkcpa230Whe-0)页面宽度，同时调整页面内部的间距、元素宽度等
+- 调整并统一了维基编辑器页面中所有右边栏的文字行间距，现在每一个以多行文本为主要内容的模块中（比如[条目修订历史](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=3109%3A10750&t=TMi2pVkcpa230Whe-0)），模块标题与内容的间距为 20px 不变，但内容的行间距缩为 12px（与其他页面的边栏保持一致），更具体的说就是让文字与分隔线之间的距离都是 12px
 
 ### 2023-02-19 16:43 - 小组页面、发布按钮微调
 
