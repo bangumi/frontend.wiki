@@ -16,6 +16,10 @@
 
 ## 更新记录
 
+### 2023-03-03 00:21 - 回复相关组件
+
+- 调整了[评论中 +1 样式](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1376%3A5183&t=f9HFPW5n8JFBbe7w-0)的行间距，待研究是否把这些文字内容的字体大小、头像大小进一步缩小
+
 ### 2023-02-23 01:00 - 维基编辑器页面
 
 - 调整了[条目封面](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=3109%3A10750&t=fnWYUE3dmD9Skz0a-0)、[关联角色](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=3109%3A10750&t=fnWYUE3dmD9Skz0a-0)、[关联人物](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=3109%3A10750&t=fnWYUE3dmD9Skz0a-0)、[关联条目](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=3109%3A10750&t=fnWYUE3dmD9Skz0a-0)等值页面的宽度，同时调整页面内部的间距、元素宽度等
