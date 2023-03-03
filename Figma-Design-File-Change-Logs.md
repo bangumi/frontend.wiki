@@ -4,17 +4,15 @@
 
 ## 目前正在动工的内容（动态更新）
 
-- 维基编辑页面下的「章节信息」「更新」「合并」「锁定」四个子页面
 - 为与「章节信息」配套，应至少完成条目页面中「章节」子页面的设计（坑已开）
-- 全站已有设计稿的默认宽度更新，主内容区域的宽度须统一变更为 1200px：
-    - [x] 主页 [`Home`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=2%3A2&t=fXNloIVRRnYXc0T6-0)
-    - [x] 搜索结果 [`Search`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=45%3A130&t=fXNloIVRRnYXc0T6-0)
-    - [x] 通知 [`Notification`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=2666%3A9575&t=fXNloIVRRnYXc0T6-0)
-    - [x] 角色 [`Character Brief`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=414%3A2125&t=fXNloIVRRnYXc0T6-0) 等
-    - [x] 小组 [`Group Home`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1272%3A3740&t=fXNloIVRRnYXc0T6-0) 等
-    - [ ] 维基编辑器 [`Wiki Editor`](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=3101%3A10839&t=fXNloIVRRnYXc0T6-0) 🚧
 
 ## 更新记录
+
+### 2023-03-03 16:53 - 维基编辑器页面
+
+- 在[章节信息编辑页面](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=3109%3A10750&t=o8EAF2sFCtLAscnY-0)中新增了管理员可见的功能按钮，暂置于最底部、与提交按钮平行
+- 完成[刷新页面](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=3109%3A10750&t=o8EAF2sFCtLAscnY-0)的设计，设计稿中演示的是已输入 ID 后预览对应条目信息的情况，建议未输入 ID 时仅显示输入框、提交按钮
+- 完成合并、解锁页面的设计，在设计文档中批注了一些设计提示
 
 ### 2023-03-03 00:21 - 回复相关组件
 
