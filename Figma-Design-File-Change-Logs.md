@@ -2,6 +2,8 @@
 
 [点击前往 Figma 项目地址](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=0%3A1&t=VXAY7ds29ui5gYLb-1)
 
+本页面用于记录设计稿的修改历史，并非网站的更新记录。
+
 ## 目前正在动工的内容（动态更新）
 
 - 条目页面中「章节」子页面的设计
