@@ -14,6 +14,12 @@
 
 ## 更新记录
 
+### 2023-04-07 10:08 - 全局评论设计修改
+
+- 修改[评论组件](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1376-5183&t=nkceIX6YyTpvNCas-0)的设计，将用户 ID 后面的签名字体从 16px 调至 14px，将头像变长从 60px 调至 40px（同步修改后面的锁定等 Logo 的宽度），删除原置于评论内容下方的「回复」「+1」等功能按钮，改为置于一条评论的右上角、以图标替代按钮文字
+- 将[人物](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1160-3114&t=nkceIX6YyTpvNCas-0)、[小组](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=1569-6795&t=nkceIX6YyTpvNCas-0)等页面中评论区的各行之间宽度由 10px 调整至 12px 以匹配上一条修改
+- 新增「贴贴」功能的相关设计
+
 ### 2023-03-03 16:53 - 维基编辑器页面
 
 - 在[章节信息编辑页面](https://www.figma.com/file/jW61odhQl5lZzhY4CqvvSF/Web-Page?node-id=3109%3A10750&t=o8EAF2sFCtLAscnY-0)中新增了管理员可见的功能按钮，暂置于最底部、与提交按钮平行
